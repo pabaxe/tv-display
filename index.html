@@ -35,17 +35,17 @@
 </head>
 
 <body>
-  <img id="tv-image" src="display.jpg" alt="TV display">
+  <img id="tv-image" src="Marathon_IOSA_Faithful_Enhanced_4K.png" alt="TV display">
 
   <script>
     /*
       Reload the image every 10 minutes.
       This helps the TV receive an updated image
-      when display.jpg is replaced online.
+      when Marathon_IOSA_Faithful_Enhanced_4K.png is replaced online.
     */
     setInterval(() => {
       const image = document.getElementById("tv-image");
-      image.src = "display.jpg?t=" + Date.now();
+      image.src = "Marathon_IOSA_Faithful_Enhanced_4K.png?t=" + Date.now();
     }, 600000);
   </script>
 </body>
